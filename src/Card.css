@@ -1,0 +1,12 @@
+.usercard {
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  padding: 15px;
+  border: 1px solid #ddd;
+  h1 {
+    font-weight: bold;
+  }
+  p {
+    font-size: 14px;
+  }
+}
